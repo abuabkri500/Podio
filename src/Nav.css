@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.above-nav {
+  background-color: #f1f1f1;
+  height: 8vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.above-nav p {
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #152a3c;
+}
+mark {
+  cursor: pointer;
+  background-color: transparent;
+  text-decoration: underline;
+  font-size: 18px;
+  color: #152a3c;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.on-first-one {
+  display: flex;
+  gap: 50px;
+  padding-left: 150px;
+}
+.on-first-ones {
+  display: flex;
+  padding-right: 10px;
+  gap: 50px;
+}
+.on-first-oness {
+  display: flex;
+  position: fixed;
+  left: 200px;
+  min-width: 800px;
+  gap: 50px;
+}
+.companys {
+  font-weight: 100;
+  font-size: 20px;
+  /* min-width: 400px; */
+  font-family: Arial, Helvetica, sans-serif;
+}
+nav {
+  background-color: white;
+  height: 12vh;
+  border-bottom: 1.2px solid black;
+  width: 100%;
+  display: flex;
+  gap: 13%;
+  justify-content: center;
+  align-items: center;
+  padding: 0 120px;
+}
+nav img {
+  width: 260px;
+}
+.feature-drops:focus-within .down {
+  display: block;
+}
+.theFeatures {
+  display: flex;
+  gap: 45px;
+}
+.theFeatures a {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+.a-tag-and-down {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  justify-content: baseline;
+}
+.the-flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* width: 80px; */
+}
+.a-tag-and-down a:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.dudu {
+  width: 1700px;
+  height: 40vh;
+  color: white;
+  background-color: black;
+  display: none;
+  padding: 5vh 300px 5vh 450px;
+  position: absolute;
+  top: 7.8vh;
+}
+
+/* .dropdown.active .dropdown-content {
+  transform: scaleY(1);
+} 
+  */
+.dudus {
+  display: none;
+}
+.a-tag-and-down:hover .dudu {
+  display: block;
+}
+
+.forms {
+  display: flex;
+  background-color: transparent;
+}
+.login {
+  background-color: transparent;
+  border: none;
+  height: 7vh;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 80px;
+}
+.login:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+.signup {
+  background-color: transparent;
+  border: none;
+  background-color: black;
+  color: white;
+  border-radius: 4vh;
+  width: 80px;
+  font-size: 15px;
+  height: 7vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.signup:hover {
+  background-color: white;
+  color: black;
+  border: 1.5px solid black;
+  transition: all 0.35s linear;
+  cursor: pointer;
+}
+.everything {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 100%;
+  top: 0;
+}
+/* 
+
+To achieve the dropdown effect with a transition, you can use the following CSS properties:
+
+1. `.dropdown-content` (the dropdown container):
+    - `position: absolute;` to position the dropdown relative to its parent.
+    - `top: 100%;` to position the dropdown below the parent.
+    - `left: 0;` to align the dropdown with the parent's left edge.
+    - `background-color: red;` to set the background color to red.
+    - `transform: scaleY(0);` to initially hide the dropdown.
+    - `transform-origin: top;` to set the origin of the transformation to the top.
+    - `transition: transform 0.5s ease-in-out;` to add a transition effect.
+
+2. `.dropdown:hover .dropdown-content` or `.dropdown.active .dropdown-content` (when the A tag is clicked):
+    - `transform: scaleY(1);` to show the dropdown with a scaling effect.
+
+Here's an example:
+.dropdown-content {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: red;
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 0.5s ease-in-out;
+}
+
+.dropdown.active .dropdown-content {
+  transform: scaleY(1);
+}
+
+In your HTML, add the `.active` class to the `.dropdown` container when the A tag is clicked. You can use JavaScript to toggle the `.active` class.
+// Get the dropdown container and the A tag
+const dropdown = document.querySelector('.dropdown');
+const dropdownTrigger = document.querySelector('.dropdown-trigger');
+
+// Add an event listener to the A tag
+dropdownTrigger.addEventListener('click', () => {
+  dropdown.classList.toggle('active');
+});
+This will create a dropdown effect where the content slides down from the top when the A tag is clicked. Adjust the transition duration and timing function to suit your needs. */

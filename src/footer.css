@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.before-footer {
+  background-color: black;
+  color: white;
+  width: 100%;
+  height: 50vh;
+  display: flex;
+  gap: 15px;
+  padding: 7vh 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.first-one {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6vh;
+  height: auto;
+}
+.two {
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+}
+.first-border{
+    background-color: white;
+    height: 0.22vh;
+    width: 100%;
+}
+.company{
+    font-weight: 100;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.two-two {
+  display: flex;
+  flex-direction: column;
+  gap: 3vh;
+}
+.two-two a:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+footer {
+  background-color: #e7eaf4;
+  height: 65vh;
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4vh;
+}
+footer img {
+  width: 150px;
+}
+footer span {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  width: 1050px;
+  font-weight: 100;
+}
+footer p {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.a-tags {
+  display: flex;
+  gap: 15px;
+}
+.a-tags a {
+  text-decoration: none;
+  font-size: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.808);
+}
+.a-tags a:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+.trade-mark {
+  background-color: transparent;
+  text-decoration: underline;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  width: 1050px;
+  font-weight: 100;
+}
+.last {
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  padding-left: 800px;
+}
+.licences,
+.do-not {
+  color: rgba(0, 0, 0, 0.861);
+  font-size: 13px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-decoration: underline;
+  font-weight: 600;
+}
